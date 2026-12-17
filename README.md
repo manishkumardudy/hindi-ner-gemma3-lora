@@ -1,4 +1,4 @@
-# Hindi NER as JSON — Gemma 3 1B + LoRA
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a2d8e1e1-05f6-42f5-ae52-984fcb077b93" /># Hindi NER as JSON — Gemma 3 1B + LoRA
 
 **Author:** Manish Kumar  
 **Assessment:** AI Research Intern — Models, Data & Evals  
@@ -14,7 +14,7 @@
 - **Reproduction guide:** [`RUN.md`](RUN.md)
 - **Release status and publication checks:** [`RELEASE_STATUS.md`](RELEASE_STATUS.md)
 - **Manual error-analysis category counts:** [`error_analysis/category_counts.csv`](error_analysis/category_counts.csv)
-- **Resume:** *To be added in a later README update.*
+- **Resume:** https://drive.google.com/file/d/16lCEaO3lDYcuBrMpYa5BD7JVDpgiaLho/view
 - **Hugging Face model:** [Gemma 3 1B Hindi NER LoRA](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora) — public model repository; adapter and tokenizer files uploaded.
 - **Hugging Face dataset:** [Naamapadam Hindi NER Cleaned](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned) — public dataset repository; cleaned train, unfiltered ablation train, validation, and data audit files uploaded. The held-out test split and gold labels are not included.
 
