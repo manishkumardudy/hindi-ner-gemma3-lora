@@ -1,3 +1,4 @@
+# Hindi NER as JSON — Gemma 3 1B + LoRA
 **Author:** Manish Kumar  
 **Assessment:** AI Research Intern — Models, Data & Evals  
 **Language:** Hindi (`hi`)  
