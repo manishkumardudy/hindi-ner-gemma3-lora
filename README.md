@@ -12,7 +12,7 @@
 - GitHub: `https://github.com/manishkumardudy/hindi-ner-gemma3-lora` *(create and push this repository)*
 - Hugging Face model: `https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora` *(staging folder provided separately; publish after Gemma terms checklist)*
 - Hugging Face dataset: **not published yet** — licence clarification required before distributing processed source text.
-- Resume: **PENDING — add the direct public resume URL before final publication.**
+- Resume: https://drive.google.com/file/d/16lCEaO3lDYcuBrMpYa5BD7JVDpgiaLho/view?usp=sharing
 - Research report: [`report/Hindi_NER_Research_Report_Manually_Reviewed_AI_Disclosure.pdf`](report/Hindi_NER_Research_Report_Manually_Reviewed_AI_Disclosure.pdf)
 - Release checklist and remaining publication gates: [`RELEASE_STATUS.md`](RELEASE_STATUS.md)
 
