@@ -14,7 +14,7 @@
 - **Reproduction guide:** [`RUN.md`](RUN.md)
 - **Release status and publication checks:** [`RELEASE_STATUS.md`](RELEASE_STATUS.md)
 - **Manual error-analysis category counts:** [`error_analysis/category_counts.csv`](error_analysis/category_counts.csv)
-- **Resume:** *To be added in a later README update.*
+- **Resume:** https://drive.google.com/file/d/16lCEaO3lDYcuBrMpYa5BD7JVDpgiaLho/view
 - **Hugging Face model:** planned repository `manishkumardudy/gemma3-1b-hindi-ner-lora`; not yet published. Do not treat this as a live model link until the upload is complete and verified.
 - **Hugging Face dataset:** not published; source-dataset redistribution remains on hold pending written licence clarification.
 
