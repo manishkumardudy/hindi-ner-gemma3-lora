@@ -15,8 +15,8 @@
 - **Release status and publication checks:** [`RELEASE_STATUS.md`](RELEASE_STATUS.md)
 - **Manual error-analysis category counts:** [`error_analysis/category_counts.csv`](error_analysis/category_counts.csv)
 - **Resume:** https://drive.google.com/file/d/16lCEaO3lDYcuBrMpYa5BD7JVDpgiaLho/view
-- **Hugging Face model:** planned repository `manishkumardudy/gemma3-1b-hindi-ner-lora`; not yet published. Do not treat this as a live model link until the upload is complete and verified.
-- **Hugging Face dataset:** not published; source-dataset redistribution remains on hold pending written licence clarification.
+- **Hugging Face model:** [Gemma 3 1B Hindi NER LoRA](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora) — Published.
+- **Hugging Face dataset:** [Naamapadam Hindi NER Cleaned](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned) — Published.
 
 ## Results at a glance
 
