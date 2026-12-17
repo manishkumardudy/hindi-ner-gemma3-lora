@@ -1,14 +1,13 @@
 # Gemma model distribution checklist
 
-The fine-tuned adapter is a Model Derivative of `google/gemma-3-1b-it`. Google's current Gemma Terms of Use were last modified April 1, 2026. Before publishing the adapter or distributing copies:
+The adapter is a Model Derivative of `google/gemma-3-1b-it`. The current model staging package was uploaded to the public Hugging Face repository below.
 
-1. Include the full current Gemma Terms of Use text in the model repository so recipients receive a copy of the agreement: https://ai.google.dev/gemma/terms
-2. Include a `NOTICE.txt` containing this exact sentence:
+- [x] Full copy of the Gemma Terms of Use included as `GEMMA_TERMS_OF_USE.txt`.
+- [x] Required exact `NOTICE.txt` included.
+- [x] Section 3.2 use restrictions incorporated as a binding condition in the model card and linked to the Gemma Prohibited Use Policy.
+- [x] Recipients notified of restrictions in the model card.
+- [x] `MODIFIED_FILES_NOTICE.txt` identifies adapter weights/configuration as modified derivative files.
+- [x] Base model attribution and exact base ID `google/gemma-3-1b-it` included.
+- [x] Public model repository created and 14/14 files uploaded: https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora
 
-   `Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms`
-
-3. Ensure the repository/model use terms incorporate the Gemma Section 3.2 prohibited-use restrictions and notify recipients that they apply.
-4. Mark modified adapter/configuration files as modified by this project.
-5. Keep the base model attribution, exact base model ID, and a link to the terms in the model card.
-
-The staging directory includes the exact NOTICE text and a URL pointer. It does **not** include a copied full agreement; add the current agreement file before upload. Do not treat the model repo as release-ready until every item is checked.
+Before future redistribution, check https://ai.google.dev/gemma/terms for revisions and retain all required notices with every copy.

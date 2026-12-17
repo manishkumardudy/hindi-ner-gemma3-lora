@@ -14,9 +14,9 @@
 - **Reproduction guide:** [`RUN.md`](RUN.md)
 - **Release status and publication checks:** [`RELEASE_STATUS.md`](RELEASE_STATUS.md)
 - **Manual error-analysis category counts:** [`error_analysis/category_counts.csv`](error_analysis/category_counts.csv)
-- **Resume:** https://drive.google.com/file/d/16lCEaO3lDYcuBrMpYa5BD7JVDpgiaLho/view
-- **Hugging Face model:** [Gemma 3 1B Hindi NER LoRA](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora) — Published.
-- **Hugging Face dataset:** [Naamapadam Hindi NER Cleaned](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned) — Published.
+- **Resume:** *To be added in a later README update.*
+- **Hugging Face model:** [Gemma 3 1B Hindi NER LoRA](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora) — public model repository; adapter and tokenizer files uploaded.
+- **Hugging Face dataset:** [Naamapadam Hindi NER Cleaned](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned) — public dataset repository; cleaned train, unfiltered ablation train, validation, and data audit files uploaded. The held-out test split and gold labels are not included.
 
 ## Results at a glance
 
@@ -74,7 +74,7 @@ The six complete-row drop counters sum to 13,996 (= 300,000 − 286,004). Retypi
 
 ### Dataset redistribution status
 
-Dataset redistribution clarification: The project author received confirmation from the Naamapadam dataset maintainers that redistribution of the processed Hindi data used in this project is permitted. The cleaned training split, unfiltered training split, and validation split have been published in the project's Hugging Face dataset repository: [Naamapadam Hindi NER Cleaned](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned). The held-out test split and its gold labels are not included in the public dataset repository. The upstream dataset card and legacy loading script contain different licence declarations (CC0-1.0 and CC BY-NC 4.0); this discrepancy and the maintainer clarification are documented in `DATA_LICENSE_REVIEW.md`.
+The project author reports receiving affirmative confirmation from the dataset maintainers that there is no objection to publishing this processed Hindi release. Based on that confirmation, the cleaned release is now available in the public [Hugging Face dataset repository](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned). The upstream metadata discrepancy is still documented for transparency: the dataset card labels the packaging **CC0-1.0**, while the legacy loading script declares **CC BY-NC 4.0**. The maintainer clarification should be retained with the project's research records; this README does not infer a broader licence grant beyond the permission the author reports receiving. See [`DATA_LICENSE_REVIEW.md`](DATA_LICENSE_REVIEW.md).
 
 ## Cleaned vs. unfiltered ablation
 
@@ -154,7 +154,7 @@ See [`RUN.md`](RUN.md) for environment setup, data preparation, baseline inferen
 └── RUN.md
 ```
 
-The Gemma LoRA adapter weights are published in the separate [Hugging Face model repository](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora).
+The Gemma adapter weights are intentionally kept out of this GitHub source repository and are published separately in the [Hugging Face model repository](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora). The model repository includes the adapter, tokenizer files, model card, and required distribution notices. See [`GEMMA_DISTRIBUTION_CHECKLIST.md`](GEMMA_DISTRIBUTION_CHECKLIST.md).
 
 ## References
 

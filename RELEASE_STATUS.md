@@ -1,25 +1,28 @@
 # Release status and final submission gates
 
-## Ready in the local release package
+## Published and verified from upload logs
 
-- [x] Source scripts for preparation, training, inference, evaluation, and tokenizer comparison
-- [x] Strict scorer and evaluation outputs
-- [x] Top-level `predictions.jsonl` (867 rows; strict JSON and PER/ORG/LOC schema validation passes)
-- [x] Base, cleaned fine-tuned, and unfiltered ablation prediction files and run logs
-- [x] Research report (DOCX and PDF) with author-confirmed 30-error review counts
-- [x] AI-tool disclosure for ChatGPT, Claude, and Gemini
-- [x] No held-out `data/test.jsonl` or test gold labels in this public-code package
-- [x] No API keys or access tokens detected in the staged text/code files
+- [x] Public GitHub source repository created and pushed: https://github.com/manishkumardudy/hindi-ner-gemma3-lora
+- [x] GitHub README updated with results, report links, AI-tools disclosure, and Hugging Face links.
+- [x] Public Hugging Face model repository created; 14/14 files uploaded: https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora
+- [x] Public Hugging Face dataset repository created; 5/5 upload items committed: https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned
+- [x] Source scripts for preparation, training, inference, evaluation, and tokenizer comparison included in GitHub.
+- [x] Strict scorer and evaluation outputs included.
+- [x] Top-level `predictions.jsonl` included (867 rows; strict JSON and PER/ORG/LOC schema validator passed).
+- [x] Base, cleaned fine-tuned, and unfiltered ablation predictions and run logs included.
+- [x] Research report (DOCX and PDF) includes the author-confirmed 30-error review counts.
+- [x] AI-tools disclosure covers ChatGPT, Claude, and Gemini.
+- [x] No held-out `data/test.jsonl` or test gold labels included in the public GitHub package or HF dataset release.
+- [x] No API keys or access tokens detected in the staged text/code scan.
+- [x] Dataset redistribution confirmation reported by the project author; processed release published with a conservative CC BY-NC 4.0 declaration and source-metadata discrepancy documented.
+- [x] Gemma adapter release includes the model card, terms copy, required NOTICE, and modified-files notice.
 
-## Still pending before public distribution
+## Remaining polish
 
-- [ ] Add the direct public resume URL to the README.
-- [ ] Create the GitHub repository under `manishkumardudy`, then push this local package and verify the public URL.
-- [ ] Authenticate to Hugging Face with a write-enabled token and verify account identity.
-- [ ] Re-check the live Gemma Terms and publish the adapter model repository with the complete terms, exact NOTICE, use restrictions, and modified-files notice.
-- [ ] Obtain written clarification from AI4Bharat resolving the CC0 dataset-card vs. CC BY-NC loader-script conflict. Until then, do not upload the processed text dataset.
-- [ ] Once the licence is confirmed, update the dataset card's licence metadata and publish the dataset repository.
+- [ ] Add the direct public resume URL to the GitHub README when available.
+- [ ] Open both Hugging Face repository pages in a signed-out/incognito browser to confirm public visibility and inspect the rendered model/dataset cards.
+- [ ] Retain the original maintainer confirmation with project records.
 
 ## Public package safety rules
 
-Do not commit `data/test.jsonl`, held-out test labels, raw upstream archives, credentials, `.env` files, private keys, or the separate model-weight staging folder into the GitHub source repository. Publish the Gemma adapter separately and retain all Gemma distribution notices. The processed source-text dataset remains out of public release until licence clarification is documented.
+Do not add `data/test.jsonl`, held-out test labels, raw upstream archives, credentials, `.env` files, private keys, or model weights to the GitHub source repository. Keep the Gemma adapter in its separate Hugging Face model repository and preserve the Gemma distribution notices.
