@@ -1,0 +1,7 @@
+primary_error_category,count,share_of_30
+Boundary / span mismatch,12,40.0%
+Missed gold entity,6,20.0%
+False positive / hallucinated entity,6,20.0%
+Spelling / orthographic mismatch,3,10.0%
+Entity-type confusion,1,3.3%
+Possible gold-label anomaly,2,6.7%

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+raw_hi/
+data/test.jsonl
+errors.csv
+errors_ablation.csv
+runs/*/checkpoint-*/

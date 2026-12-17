@@ -1,0 +1,31 @@
+
+=== STRICT (primary) ===
+base: invalid JSON 24.45% (scored as no predictions)
+  PER      P 0.4757  R 0.2722  F1 0.3462
+  ORG      P 0.3787  R 0.2171  F1 0.2760
+  LOC      P 0.4888  R 0.2134  F1 0.2971
+  overall  P 0.4505  R 0.2385  F1 0.3119
+  overall F1 95% CI (0.2813, 0.3446)
+ft: invalid JSON 0.00% (scored as no predictions)
+  PER      P 0.7880  R 0.8139  F1 0.8007
+  ORG      P 0.6702  R 0.7314  F1 0.6995
+  LOC      P 0.7729  R 0.7818  F1 0.7773
+  overall  P 0.7498  R 0.7812  F1 0.7652
+  overall F1 95% CI (0.7442, 0.7858)
+F1 gain (ft - base) 95% CI (0.4208, 0.4872)
+
+=== lenient ===
+base: invalid JSON 24.45% (scored as no predictions)
+  PER      P 0.4757  R 0.2722  F1 0.3462
+  ORG      P 0.3787  R 0.2171  F1 0.2760
+  LOC      P 0.4888  R 0.2134  F1 0.2971
+  overall  P 0.4505  R 0.2385  F1 0.3119
+  overall F1 95% CI (0.2813, 0.3446)
+ft: invalid JSON 0.00% (scored as no predictions)
+  PER      P 0.7880  R 0.8139  F1 0.8007
+  ORG      P 0.6702  R 0.7314  F1 0.6995
+  LOC      P 0.7729  R 0.7818  F1 0.7773
+  overall  P 0.7498  R 0.7812  F1 0.7652
+  overall F1 95% CI (0.7442, 0.7858)
+F1 gain (ft - base) 95% CI (0.4208, 0.4872)
+

@@ -1,0 +1,20 @@
+
+ABLATION STUDY — DATA CLEANING
+
+Cleaned model:
+Overall F1 = 0.7652
+95% CI = 0.7442 to 0.7858
+Invalid JSON = 0.00%
+
+Unfiltered model:
+Overall F1 = 0.7755
+95% CI = 0.7534 to 0.7993
+Invalid JSON = 0.12%
+
+F1 gain (cleaned - unfiltered) = -0.0103
+95% CI = -0.028 to 0.0072
+
+Conclusion:
+The ablation does not show a statistically clear
+F1 improvement from the cleaning pipeline
+in this single-seed experiment.

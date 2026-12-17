@@ -1,0 +1,2 @@
+Current Gemma Terms of Use (last modified April 1, 2026): https://ai.google.dev/gemma/terms
+A full copy of the current agreement must accompany the public distribution of this Model Derivative.

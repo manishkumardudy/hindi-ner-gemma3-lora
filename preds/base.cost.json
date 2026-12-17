@@ -1,0 +1,7 @@
+{
+  "sentences": 867,
+  "seconds": 1362.751980304718,
+  "gpu": "Tesla T4",
+  "batch": 1,
+  "avg_tokens_per_sentence": 28.90542099192618
+}
