@@ -1,5 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a2d8e1e1-05f6-42f5-ae52-984fcb077b93" /># Hindi NER as JSON — Gemma 3 1B + LoRA
-
 **Author:** Manish Kumar  
 **Assessment:** AI Research Intern — Models, Data & Evals  
 **Language:** Hindi (`hi`)  
