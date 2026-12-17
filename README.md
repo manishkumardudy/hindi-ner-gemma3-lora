@@ -74,7 +74,7 @@ The six complete-row drop counters sum to 13,996 (= 300,000 − 286,004). Retypi
 
 ### Dataset redistribution status
 
-The source dataset's Hugging Face card currently labels the packaging **CC0-1.0**, while its legacy loading script declares **CC BY-NC 4.0**. These declarations conflict. Until the dataset maintainers provide written clarification of the applicable licence and redistribution permissions, the processed source-text dataset is not published and must not be uploaded from the separate staging package. This is a release caution, not legal advice. See [`DATA_LICENSE_REVIEW.md`](DATA_LICENSE_REVIEW.md).
+Dataset redistribution clarification: The project author received confirmation from the Naamapadam dataset maintainers that redistribution of the processed Hindi data used in this project is permitted. The cleaned training split, unfiltered training split, and validation split have been published in the project's Hugging Face dataset repository: [Naamapadam Hindi NER Cleaned](https://huggingface.co/datasets/manishkumardudy/naamapadam-hindi-ner-cleaned). The held-out test split and its gold labels are not included in the public dataset repository. The upstream dataset card and legacy loading script contain different licence declarations (CC0-1.0 and CC BY-NC 4.0); this discrepancy and the maintainer clarification are documented in `DATA_LICENSE_REVIEW.md`.
 
 ## Cleaned vs. unfiltered ablation
 
@@ -154,7 +154,7 @@ See [`RUN.md`](RUN.md) for environment setup, data preparation, baseline inferen
 └── RUN.md
 ```
 
-The Gemma adapter weights are intentionally kept out of this GitHub source repository and are intended for a separate Hugging Face model repository after the current Gemma distribution checklist is satisfied. See [`GEMMA_DISTRIBUTION_CHECKLIST.md`](GEMMA_DISTRIBUTION_CHECKLIST.md).
+The Gemma LoRA adapter weights are published in the separate [Hugging Face model repository](https://huggingface.co/manishkumardudy/gemma3-1b-hindi-ner-lora).
 
 ## References
 
